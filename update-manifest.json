@@ -1,9 +1,9 @@
 {
   "version": "1.5.0",
   "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.5.0/Install-Satrine-1.5.0.exe",
-  "sha256": "cad16fbf2ebd538c17e9468827c5415bafa9900a1362d772c1346a95f90daa92",
-  "size": 140907857,
+  "sha256": "32c3b7186ed48f67619a47b0871c5fe0b195c4ba7e9df7fa26f0560631ebeffa",
+  "size": 140907959,
   "notes": "Satrine 1.5.0 adds Back up my Satrine and Restore my Satrine for bookmarks, favorite websites, history, notes, reminders and settings, plus a separate password-protected Password Vault backup.\n\n- Back up my Satrine (Settings > About Satrine, or Help): saves one JSON file with your bookmarks (each keeps its homepage favorite flag), history, notes, reminders and settings. Saved passwords are never in this file.\n- Restore my Satrine: pick a backup file and confirm. Missing bookmarks, favorite flags, history visits, notes and reminders come back, the saved settings are applied, and items added after the backup stay. Restoring the same file twice adds nothing twice.\n- Password Vault backup: in the unlocked vault, Back up vault... locks your logins, categories and one-time code keys in their own .vault file with a backup password you choose (AES-256-GCM with a scrypt key). Restore vault backup... asks for that password and brings the logins back; a wrong password or a changed file is refused.\n- Machine-only settings stay out of the Satrine backup: extension folders, theme background image, download and torrent folders, Tor and Free VPN route choices, Remember Me trusted sites and first-run markers.\n- Tests: new unit tests for the backup and restore round trip and the vault backup encryption, and new end-to-end checks for the backup file, restore, vault backup and restore (47 E2E checks).",
-  "publishedAt": "2026-12-23T05:09:54.538Z",
-  "signature": "Zinh06N3ooQDYOp3CorgtII+oPoIBHAGZlpvti6U1dtb88N+zF5qpWZ5TTdi5p2rlWfiKhI69vkWEwBpoG5ADg=="
+  "publishedAt": "2026-12-23T05:44:36.786Z",
+  "signature": "nAAqX4QNw1572TYLxcqRzYXzF99FbnddXSjalRg40cnKhPYsbzI78p06z2U39End47Hs/FACKUDdgfla2r0ADA=="
 }
