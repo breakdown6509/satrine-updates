@@ -1,9 +1,9 @@
 {
   "version": "1.5.0",
   "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.5.0/Install-Satrine-1.5.0.exe",
-  "sha256": "1af1c284c43e9039de60639ccd6f42e424aafd8d5f0b79d2dd81a935ad546c38",
-  "size": 140908234,
+  "sha256": "84b9353abe10be94a0c3cd59d4e5033cfa65e1ffa7fb8ba73f1c157470619d09",
+  "size": 140908537,
   "notes": "Satrine 1.5.0 adds Back up my Satrine and Restore my Satrine for bookmarks, favorite websites, history, notes, reminders and settings, plus a separate password-protected Password Vault backup.\n\n- Back up my Satrine (Settings > About Satrine, or Help): saves one JSON file with your bookmarks (each keeps its homepage favorite flag), history, notes, reminders and settings. Saved passwords are never in this file.\n- Restore my Satrine: pick a backup file and confirm. Missing bookmarks, favorite flags, history visits, notes and reminders come back, the saved settings are applied, and items added after the backup stay. Restoring the same file twice adds nothing twice.\n- Password Vault backup: in the unlocked vault, Back up vault... locks your logins, categories and one-time code keys in their own .vault file with a backup password you choose (AES-256-GCM with a scrypt key). Restore vault backup... asks for that password and brings the logins back; a wrong password or a changed file is refused.\n- Machine-only settings stay out of the Satrine backup: extension folders, theme background image, download and torrent folders, Tor and Free VPN route choices, Remember Me trusted sites and first-run markers.\n- Tests: new unit tests for the backup and restore round trip and the vault backup encryption, and new end-to-end checks for the backup file, restore, vault backup and restore (47 E2E checks).",
-  "publishedAt": "2026-12-23T06:43:44.495Z",
-  "signature": "UCNWUpPpuOeOAmq1o8gWPHuZis6dcmI9bWRQYXEVIdC0kvhdJH47S8z5BGu/evrDAeckIMjs6mkTSGSQJ1SECA=="
+  "publishedAt": "2026-12-23T07:20:28.990Z",
+  "signature": "BsAhGSgpnR2TSAqwMB2WmYLgqBfj2VUnZY+eDrPz/0F3TDhEcOwGCyRjngYHrWQBW7FlC3ST3uJAaoJoEqZ6CA=="
 }
