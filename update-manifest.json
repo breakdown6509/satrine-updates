@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.3.0/Install-Satrine-1.3.0.exe",
-  "sha256": "0dd92790d3780077e541ed67602251c54331056d5a376bc8ef09b000f7cfff60",
-  "size": 140896875,
-  "notes": "Satrine 1.3.0 adds a full free ad blocker, on by default in Settings > Privacy & Security. It uses the free, open-source Ghostery adblocker engine and 15 free public filter lists: EasyList, EasyPrivacy and 13 uBlock Origin lists (including the 2025 and 2026 lists). The lists are bundled for offline use and refresh automatically through Tor or the Free VPN. Ads, tracking and analytics requests are cancelled before they leave the browser, ad spaces are hidden (including Yahoo Mail), and Yahoo Mail no longer triggers a false Safe Browsing warning.",
-  "publishedAt": "2026-12-23T03:05:17.404Z",
-  "signature": "zdggU4Lv7/P9bfbzt8GzOW4wkVCMXUx2lJoobOIK0ZqsKTK4R2eLBYqIrsHwec9Q7WhwlR12fytx3qmCuqr9Cg=="
+  "version": "1.4.0",
+  "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.4.0/Install-Satrine-1.4.0.exe",
+  "sha256": "7a903ee685b47fc274d73cf4301b48363c12b8e7b517fb71f7327062cfbb81f7",
+  "size": 140899805,
+  "notes": "Satrine 1.4.0 adds Side By Side and makes Escape leave full screen.\n\n- Side By Side: right-click a page and choose Side By Side to show two tabs next to each other in equal halves of the page area, for example two videos playing at the same time. The submenu lists Put \"<tab title>\" on the Right for every other open tab and Open a New Tab on the Right (new tab in the right half with the cursor in the address bar). Click in a pane to make its tab active. Stop Side by Side returns to one page; the split also ends when you close a pane, switch to a tab outside the split, open a normal New Tab or start Advanced Mode MultiView.\n- Escape leaves full screen: in a full-screen window, Esc returns the window to its standard size, from a web page and from the toolbar. If a video player is in HTML5 full screen, one Esc leaves the video full screen and returns the window to its standard size.\n- Tests: 132 unit tests and 46 end-to-end checks pass. Installer: Install-Satrine-1.4.0.exe.",
+  "publishedAt": "2026-12-23T03:44:55.783Z",
+  "signature": "dA300sGbEoijK2n/dR0Ihpwh4U51JIL8EjbjnznWjaEE0kjtFHKjQnjFS6dGPN9XHtyZ6Wi1vdwwjxfhVmWDDQ=="
 }
