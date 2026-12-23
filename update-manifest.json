@@ -1,9 +1,9 @@
 {
   "version": "1.1.0",
   "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.1.0/Install-Satrine-1.1.0.exe",
-  "sha256": "84b62c90187e3949b4c562104ec404409d1434769f218889186bfb562a5d22fb",
-  "size": 139531133,
+  "sha256": "f4be5a55d87da8d7529619dca3d9357e1474867a2e7a6e87810bfc695bf061ef",
+  "size": 139531200,
   "notes": "Satrine 1.1.0 adds the update prompt: Satrine checks the signed update feed when it starts and every 6 hours, and shows the Update Satrine bar when a newer version is ready. Settings > Updates has a new Check for updates automatically switch.",
-  "publishedAt": "2026-12-22T23:33:56.253Z",
-  "signature": "4m5RLGjpusN2zXnmZA5lusVCyjiq+vB/OFvbbfuV4kX0vKnJTUHPfR5OBOmSPtFtAZqHT5ksRoSAJVXgSfRMBw=="
+  "publishedAt": "2026-12-23T00:02:08.073Z",
+  "signature": "u9nEdcrK9x8en7E96XSAcb1qcIFOr4sB9IuQEEeUl/tPA2db0U2VxudezSOOfYptyeFnDDY3wYiyZB2LINH1Bw=="
 }
