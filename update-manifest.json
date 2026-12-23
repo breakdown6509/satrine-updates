@@ -1,9 +1,9 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.2.0/Install-Satrine-1.2.0.exe",
-  "sha256": "bca5d11a64766b6407208b40d8790f5180bd34fda90f5e1094a5fe95d7203a0e",
-  "size": 139532650,
-  "notes": "Satrine 1.2.0 adds Restore to default and brings back the original Satrine logo on the default theme.\n\n- Settings > Appearance: new Restore to default button. After you confirm (Yes, restore defaults / Cancel), it puts the theme and every Satrine setting back to its default values: Satrine Dark theme, no custom accent color, no theme background image, Standard mode, normal text size and default privacy, search, AI, accessibility and update settings. Bookmarks, history, saved passwords, open tabs, downloads, added extensions, personal Quick Shortcuts and Quick Links, trusted websites, Family & Friends links, learned lessons, onboarding and the Tor / VPN route choices stay.\n- Original logo: on the default Satrine Dark theme with no custom accent color and high contrast off, the Satrine logo in the title bar and on the New Tab, Welcome, Torrents and Satine results pages shows its original purple, blue and orange artwork, the same as the desktop icon. Other themes, custom accent colors and high contrast still tint the logo.\n- Help text for Theme, Custom accent color and Color wheel updated; 43 E2E checks and 124 unit tests pass.",
-  "publishedAt": "2026-12-23T01:13:42.734Z",
-  "signature": "C2XIC+UjvfjAkhgzyHct81fj3/KWyooegR3heYWIJQry0eJfW+td0usMVdtF3ClBzMLsE5ldPr67q6szjpY7BQ=="
+  "version": "1.3.0",
+  "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.3.0/Install-Satrine-1.3.0.exe",
+  "sha256": "26967f4b8366a463c856041ace32f89a47b1044b20cf034da33e4a6292e45158",
+  "size": 140826885,
+  "notes": "Satrine 1.3.0 adds a free ad blocker. It cancels ad and tracking requests and hides ad spaces on websites such as Yahoo Mail, using the free EasyList, EasyPrivacy and uBlock Origin filter lists. The lists are included with the browser and update automatically. Settings > Privacy & Security has a new Block ads on websites switch, and it is on by default. About Satrine shows the ads blocked count. This update also fixes a Safe Browsing false warning on Yahoo Mail.",
+  "publishedAt": "2026-12-23T02:33:13.454Z",
+  "signature": "6Wf2Ky2sWjFt9yilwKmGlmRwqe8ZLe+v7nUkgFqZfZ8RVEsbM763MobmsL8MgX8pv6JkgY1lbXWaeZ8lpQExAg=="
 }
