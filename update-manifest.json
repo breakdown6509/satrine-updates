@@ -1,9 +1,9 @@
 {
   "version": "1.4.0",
   "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.4.0/Install-Satrine-1.4.0.exe",
-  "sha256": "7a903ee685b47fc274d73cf4301b48363c12b8e7b517fb71f7327062cfbb81f7",
-  "size": 140899805,
-  "notes": "Satrine 1.4.0 adds Side By Side and makes Escape leave full screen.\n\n- Side By Side: right-click a page and choose Side By Side to show two tabs next to each other in equal halves of the page area, for example two videos playing at the same time. The submenu lists Put \"<tab title>\" on the Right for every other open tab and Open a New Tab on the Right (new tab in the right half with the cursor in the address bar). Click in a pane to make its tab active. Stop Side by Side returns to one page; the split also ends when you close a pane, switch to a tab outside the split, open a normal New Tab or start Advanced Mode MultiView.\n- Escape leaves full screen: in a full-screen window, Esc returns the window to its standard size, from a web page and from the toolbar. If a video player is in HTML5 full screen, one Esc leaves the video full screen and returns the window to its standard size.\n- Tests: 132 unit tests and 46 end-to-end checks pass. Installer: Install-Satrine-1.4.0.exe.",
-  "publishedAt": "2026-12-23T03:44:55.783Z",
-  "signature": "dA300sGbEoijK2n/dR0Ihpwh4U51JIL8EjbjnznWjaEE0kjtFHKjQnjFS6dGPN9XHtyZ6Wi1vdwwjxfhVmWDDQ=="
+  "sha256": "1f4530adeef9fabf118675a49425f75a37740c60ab22d04c896edd7af4cfa3e6",
+  "size": 140900282,
+  "notes": "Satrine 1.4.0 adds Side By Side and makes Escape leave full screen.\n\n- Side By Side: right-click a page and choose Side By Side to show two tabs next to each other in equal halves of the page area, for example two videos playing at the same time. The submenu lists Put \"<tab title>\" on the Right for every other open tab of the same kind (normal tabs with normal tabs, private with private) and Open a New Tab on the Right (new tab in the right half with the cursor in the address bar). Click in a pane to make its tab active. If a video player's own full-screen button is pressed inside a pane, that pane fills the page area while full screen and Escape returns to the split. Stop Side by Side returns to one page; the split also ends when you close a pane, switch to a tab outside the split, open a new foreground tab or start Advanced Mode MultiView. On YouTube, right-click the page outside the video player to reach Satrine's menu.\n- Escape leaves full screen: in a full-screen window, Esc returns the window to its standard size, from a web page and from the toolbar. If a video player is in HTML5 full screen, one Esc leaves the video full screen and returns the window to its standard size.\n- Tests: 132 unit tests and 46 end-to-end checks pass. Installer: Install-Satrine-1.4.0.exe.",
+  "publishedAt": "2026-12-23T04:31:43.124Z",
+  "signature": "+B7cetdmGKppHUR9cIF+MtlcYLPLbPlQQkAJuOhprCAO9mMabN2aumk24vVogdAbq9KkUunhmWU4KVA/xowuBQ=="
 }
