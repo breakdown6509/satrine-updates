@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.1.0/Install-Satrine-1.1.0.exe",
-  "sha256": "f4be5a55d87da8d7529619dca3d9357e1474867a2e7a6e87810bfc695bf061ef",
-  "size": 139531200,
-  "notes": "Satrine 1.1.0 adds the update prompt: Satrine checks the signed update feed when it starts and every 6 hours, and shows the Update Satrine bar when a newer version is ready. Settings > Updates has a new Check for updates automatically switch.",
-  "publishedAt": "2026-12-23T00:02:08.073Z",
-  "signature": "u9nEdcrK9x8en7E96XSAcb1qcIFOr4sB9IuQEEeUl/tPA2db0U2VxudezSOOfYptyeFnDDY3wYiyZB2LINH1Bw=="
+  "version": "1.2.0",
+  "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.2.0/Install-Satrine-1.2.0.exe",
+  "sha256": "6783492b2f174471f8b6a0c10520fd09106166e0ed502f68a52d9c1908d696e1",
+  "size": 139532509,
+  "notes": "Satrine 1.2.0 adds Restore to default and brings back the original Satrine logo on the default theme.\n\n- Settings > Appearance: new Restore to default button. After you confirm (Yes, restore defaults / Cancel), it puts the theme and every Satrine setting back to its default values: Satrine Dark theme, no custom accent color, no theme background image, Standard mode, normal text size and default privacy, search, AI, accessibility and update settings. Bookmarks, history, saved passwords, open tabs, downloads, added extensions, trusted websites, onboarding and the Tor / VPN route choices stay.\n- Original logo: on the default Satrine Dark theme with no custom accent color and high contrast off, the Satrine logo in the title bar and on the New Tab, Welcome, Torrents and Satine results pages shows its original purple, blue and orange artwork, the same as the desktop icon. Other themes, custom accent colors and high contrast still tint the logo.\n- Help text for Theme, Custom accent color and Color wheel updated; 43 E2E checks and 124 unit tests pass.",
+  "publishedAt": "2026-12-23T00:46:54.271Z",
+  "signature": "X+sg5giYVtCQCa/X/+zNIOvUnttj37z5rPF9txyFpsGBHooMquQeQBiCLAjpRWVqj+Ufne8mOVUM1feJ26zmBA=="
 }
