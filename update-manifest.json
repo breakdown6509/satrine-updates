@@ -1,9 +1,9 @@
 {
-  "version": "1.6.2",
-  "url": "https://github.com/breakdown6509/satrine-browser/releases/download/v1.6.2/Install-Satrine-1.6.2.exe",
-  "sha256": "49a12558fd98d65511b896fd4aecbe04d59d8b5a21a94df098ee6ac6f5fa7d4c",
-  "size": 140930899,
-  "notes": "Satrine 1.6.2.\n\n- Updates always apply to the installed desktop copy: Install update now passes /currentuser and the folder of the installed Satrine copy to Satrine Setup, so every update installs in place over the Desktop version in the same folder and keeps your data.\n- The update bar and Settings now say that the update installs over the installed desktop copy (the Desktop version).\n- Includes all 1.6.1 features: bookmarks bar overflow arrow », Satine search with a SQLite index, synonyms, better ranking and the Index health panel, and the 1.6.0 tab tools.\n- This installer is not code-signed. Windows SmartScreen may show a warning: choose More info > Run anyway if you trust the file.",
-  "publishedAt": "2026-12-24T08:58:33.392Z",
-  "signature": "nYV3RL+mzxXHf6PRTkK06zLumclUVgISmG2YtYAek4bxpP0C6Q1wvQ0wiY10hibGfZhbEMV3BHAv92uij5hcBA=="
+  "version": "1.6.3",
+  "url": "https://github.com/breakdown6509/satrine-browser/releases/download/v1.6.3/Install-Satrine-1.6.3.exe",
+  "sha256": "806a7c126e2af3f8492380aa4636866c033d2b88f92887041db9a4d745043f3d",
+  "size": 140935926,
+  "notes": "Satrine 1.6.3 — Bookmark website icons\n\nBookmarks now show the website's own icon (favicon) instead of a colored letter when the site has one:\n- In the bookmarks bar, the Bookmarks dialog, the » More bookmarks menu and the My Favorite Websites card on the homepage.\n- Satrine asks the bookmarked website itself for its icon (the icon link in the page, then /favicon.ico). It uses no third-party icon service, sends no cookies, and follows the same Tor, Free VPN or direct route as your tabs.\n- Only clean PNG, JPEG, GIF, ICO, WebP, BMP and static SVG images up to 64 KB are used. Icons are saved in bookmark-icons.json for 30 days; a website without an icon keeps its letter badge and is asked again at most once a day.\n- History and tab badges stay letters.\n\nAfter you install:\n- Updates install over the installed desktop copy (the Desktop version) in the same folder and keep your settings, bookmarks, history and saved passwords.\n- Installed 1.6.0 and newer copies find 1.6.3 with Check for updates; installed 1.5.x copies find it on the public update feed.\n- The installer is not code-signed. If Windows SmartScreen shows a warning, choose More info, then Run anyway.",
+  "publishedAt": "2026-12-24T10:06:58.168Z",
+  "signature": "mh4VRzErzk+/FBqg/9aG4riUhovAqokFNtYLTNV+bYCRrs2sOFje6R/NS4tV/LnT6yPrHKLFUAtvT0EJBFlSAw=="
 }
