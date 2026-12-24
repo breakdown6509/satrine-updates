@@ -3,7 +3,7 @@
   "url": "https://github.com/breakdown6509/satrine-browser/releases/download/v1.6.0/Install-Satrine-1.6.0.exe",
   "sha256": "17b1d51b01bba70a2d58ee579576a3958bdda66ac379d5019f4f014f32e7d575",
   "size": 140918268,
-  "notes": "Satrine 1.6.0.",
-  "publishedAt": "2026-12-24T06:54:07.188Z",
-  "signature": "1MlBZ4Mq1wdYS5151z4oKe/su8HbZxdCLTHZjuJ5vuQBTPvJhOBxXgMt1vRPDEsSbU86vU/fPT4s5oVNtSwnAQ=="
+  "notes": "Satrine 1.6.0.\n\n- Updates now come from the GitHub releases of breakdown6509/satrine-browser. Settings > Updates > Check for updates downloads, checks and starts the installer in one click.\n- Fixed the update check HTTP 404: installed 1.5.x copies now find 1.6.0 on the public satrine-updates feed and install it from the GitHub release.\n- New in 1.6.0: tab search (Ctrl+Shift+K), vertical tabs, tab sleep, restore last session bar, new Tor circuit for this site, code signing build scripts.\n- This installer is not code-signed. Windows SmartScreen may show a warning: choose More info > Run anyway if you trust the file.",
+  "publishedAt": "2026-12-24T07:02:35.830Z",
+  "signature": "GHDr3NN/NKpyUzbo4Qub7FIdb8hKjo5K564qq+xfX+effch0BH2qhGMQ1quUa1I//oiALar1ZIgm8tStDVL1AQ=="
 }
