@@ -1,9 +1,0 @@
-{
-  "version": "1.5.1",
-  "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.5.1/Install-Satrine-1.5.1.exe",
-  "sha256": "c7e75a4fdc89fef3a22503a41f3aa95218e9d9327a49a303ac906906ba3d5755",
-  "size": 140912232,
-  "notes": "Google sign-in bar: on Google OAuth sign-in pages a bar says Google sign-in does not work in this browser and offers Open in Chrome and Open in Edge buttons that open the page where sign-in began. Plain Google sign-in pages keep working. Shorter README and cleaner docs.",
-  "publishedAt": "2026-12-24T05:54:19.144Z",
-  "signature": "dQ7Sn8mVWEEoBGYcdxa3SYMFYy57OM7gptQQP/wep8wGebn1B+1YnVwzQduSQTY5vOlnK7VeXS6QD/KTt4XaAg=="
-}
