@@ -1,9 +1,26 @@
 {
-  "version": "1.6.7",
-  "url": "https://github.com/breakdown6509/satrine-browser/releases/download/v1.6.7/Install-Satrine-1.6.7.exe",
-  "sha256": "ff3c77df8b41897766a1225caf76714644010d68c864ce6cedb34334e275f574",
-  "size": 140942599,
-  "notes": "Satrine 1.6.7 — Follow-up fixes from the 1.6.6 code review\n\nSatrine 1.6.7 fixes the three items that were left as known limits in the 1.6.6 code review. It has no new features.\n\nMouse gestures on web pages:\n- In Advanced Mode, with mouse gestures turned on, hold the right mouse button on a page, drag in a direction, then release. The gesture runs the action from your gesture map (for example down opens a new tab).\n- A plain right-click still opens the page menu. Gestures are off in Easy and Standard Mode and when the layout has them off; a right-drag with gestures off does nothing and keeps the page menu.\n- Gestures apply to the top-level page. A drag that starts inside a cross-origin iframe (for example an embedded video or map) keeps the iframe's own menu and runs no action.\n\nPortable build:\n- The PowerShell zip fallback now passes the two folder paths in environment variables, and the PowerShell command text is fixed. Folder names with $, backticks, quotes, brackets, & or ; no longer break the build or run as code.\n\nUpdates:\n- Update information from the public feed, the GitHub release list and the signed manifest is read with a byte limit before the text is parsed. An answer that declares or streams more than the limit is refused and its body is cancelled at once.\n\nAll 1.6.6 fixes are included.\n\nAfter you install:\n- Updates install over the installed desktop copy (the Desktop version) in the same folder and keep your settings, bookmarks, history and saved passwords.\n- Installed 1.6.0 and newer copies find 1.6.7 with Check for updates; installed 1.5.x copies find it on the public update feed.\n- The installer is not code-signed. If Windows SmartScreen shows a warning, choose More info, then Run anyway.",
-  "publishedAt": "2026-12-24T20:35:57.377Z",
-  "signature": "z8CVcHJ99buTA1qcHpTVXM0ABnzj6+yZDxP10Sgm9CbIZW9Ba5ZIZFbIwZWCYrcTmkDhFhQyH/8HrQ82EOCaAw=="
+  "version": "1.7.0",
+  "url": "https://github.com/breakdown6509/satrine-browser/releases/download/v1.7.0/Install-Satrine-1.7.0.exe",
+  "sha256": "997355420ae108eaf68c8f72e425f9573c8151bfd3e2ae8322acccf9ec066f83",
+  "size": 140949318,
+  "notes": "Satrine 1.7.0 — follow-up items from the 1.6.x review.\n\nNew in 1.7.0:\n- Custom search engine: Settings > Search engine now has Custom search name and Custom search address. Use an https address with %s where the search words go, for example https://example.com/search?q=%s. http addresses are refused; an invalid saved address falls back to Satine.\n- Safer updates: the signed update list carries a publish sequence and an expiry date (one year) with a second signature. Satrine refuses an expired list and an older replayed list. Older Satrine copies still read the same list.\n- Portable and standalone updates: the signed list now includes the portable zip and the standalone exe. Portable copies download their own file, check its size and SHA-256, and offer Open updates folder. The installed desktop copy keeps installing in place.\n- Gesture trail: a blue line and dot follow the pointer while you draw a mouse gesture in Advanced Mode.\n- Crash restore: after a page process stops and you reload the tab, the scroll position and typed form text come back once (passwords are never kept; data stays in memory).\n- Beta update channel: Settings > Updates > Update channel (Stable or Beta). Stable gets full releases only; Beta also gets test releases such as 1.8.0-beta.1.\n- Packaged build smoke test now runs in CI.\n\nNot finished: code signing needs a purchased certificate (the signed-build workflow is ready); multiple windows are not done yet; mouse gestures in cross-origin iframes stay a known limit.\n\nTests: 166 unit tests, 47 end-to-end checks, 23 Advanced Mode steps, 26 GitHub update checks, and the packaged smoke test.",
+  "publishedAt": "2026-12-24T22:02:40.724Z",
+  "sequence": 1798149760,
+  "expiresAt": "2027-12-24T22:02:40.724Z",
+  "assets": {
+    "portable": {
+      "name": "Satrine-Portable-1.7.0-win-x64.zip",
+      "url": "https://github.com/breakdown6509/satrine-browser/releases/download/v1.7.0/Satrine-Portable-1.7.0-win-x64.zip",
+      "sha256": "74b9c129925a5d79a69300af3a18fb6005f6bd33e946a56728f56b25187e9ac6",
+      "size": 184152928
+    },
+    "standalone": {
+      "name": "Satrine-Standalone-1.7.0-win-x64.exe",
+      "url": "https://github.com/breakdown6509/satrine-browser/releases/download/v1.7.0/Satrine-Standalone-1.7.0-win-x64.exe",
+      "sha256": "a3773632d7f358338b29dab495701c85796713d762aa21b12021afa96d546dcd",
+      "size": 123461796
+    }
+  },
+  "signature": "cXWXuy6lSG5uHHXQeMojRGPzvoCGo1uBX2OHE55pGCUpnuY8N2urWdJqy4stVr/usvuvRtpisBYsta85MzpBBQ==",
+  "signatureV2": "YBWg5V+jl1kmBBNvYVDmweuppTC8fxflDOHQHDWxFXvEcObIEiCSBmtkygBJrgF4hVNMpFP02BllkXTmOd3yBA=="
 }
