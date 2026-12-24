@@ -1,9 +1,9 @@
 {
-  "version": "1.6.0",
-  "url": "https://github.com/breakdown6509/satrine-browser/releases/download/v1.6.0/Install-Satrine-1.6.0.exe",
-  "sha256": "17b1d51b01bba70a2d58ee579576a3958bdda66ac379d5019f4f014f32e7d575",
-  "size": 140918268,
-  "notes": "Satrine 1.6.0.\n\n- Updates now come from the GitHub releases of breakdown6509/satrine-browser. Settings > Updates > Check for updates downloads, checks and starts the installer in one click.\n- Fixed the update check HTTP 404: installed 1.5.x copies now find 1.6.0 on the public satrine-updates feed and install it from the GitHub release.\n- New in 1.6.0: tab search (Ctrl+Shift+K), vertical tabs, tab sleep, restore last session bar, new Tor circuit for this site, code signing build scripts.\n- This installer is not code-signed. Windows SmartScreen may show a warning: choose More info > Run anyway if you trust the file.",
-  "publishedAt": "2026-12-24T07:02:35.830Z",
-  "signature": "GHDr3NN/NKpyUzbo4Qub7FIdb8hKjo5K564qq+xfX+effch0BH2qhGMQ1quUa1I//oiALar1ZIgm8tStDVL1AQ=="
+  "version": "1.6.1",
+  "url": "https://github.com/breakdown6509/satrine-browser/releases/download/v1.6.1/Install-Satrine-1.6.1.exe",
+  "sha256": "1a9d1041f650479f5ecae58a9a03b7e9b9a0ab3a6421aa04242e64863a4e4e8b",
+  "size": 140930456,
+  "notes": "Satrine 1.6.1.\n\n- Bookmarks bar overflow arrow: when bookmarks do not fit in the bar, a » arrow appears before the manage button, like Chrome. Click it for a menu of the bookmarks that are not shown; pick one to open it in the current tab, or Ctrl+click it to open a new tab. The arrow hides when every bookmark fits and the bar no longer scrolls sideways.\n- Satine search: the page index is now a SQLite database (index.sqlite, built on Node's own SQLite). An old pages.json index is imported once (a damaged pages.json falls back to pages.json.bak) and a backup copy index.sqlite.bak protects the index.\n- Satine search uses 32 built-in synonym groups (for example car → automobile), also for word forms like buying → purchase. Pages rank higher when your words are close together or in the title and headings, and each result explains these signals.\n- New Index health panel in the Satine dashboard with 12 real checks: database file and integrity, indexed pages, stored rows, search terms, vocabulary, synonym groups, spam signals, pages due for a recrawl, backup copy, recovery and crawler state.\n- Includes all 1.6.0 features: tab search (Ctrl+Shift+K), vertical tabs, tab sleep, restore last session bar, new Tor circuit for this site, and updates from GitHub releases.\n- This installer is not code-signed. Windows SmartScreen may show a warning: choose More info > Run anyway if you trust the file.",
+  "publishedAt": "2026-12-24T08:26:07.261Z",
+  "signature": "aqQXgYBlUbbdHN+rOezqkPQBcWwh+isv3oUQ+nZWY0slEDIFtqEtj/gyqN21Nxxu+zCkDEj7SEc6NLmTdTcmDw=="
 }
