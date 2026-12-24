@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.5.0/Install-Satrine-1.5.0.exe",
-  "sha256": "1d244a0959727b2ec3220c3c97f1c7bcb4d6d661f884d597f0522ce782af7e6a",
-  "size": 140910431,
-  "notes": "Satrine 1.5.0, updated build: adds Back up my Satrine and Restore my Satrine for bookmarks, favorite websites, history, notes, reminders and settings, plus a separate password-protected Password Vault backup.\n\n- Yahoo Mail: ad blocking is now left off on Yahoo Mail pages, so clicking a message shows the message view again. Other Yahoo sites still get ad blocking.\n- Google sign-in pages on accounts.google.com and accounts.youtube.com no longer have the page user agent redefined and are left out of ad blocking.\n- Advanced Mode only: a Control Center button at the bottom-left of the New Tab homepage opens the Advanced Control Center with all 15 tools.\n- New Tab opens at the top and the search box takes keyboard focus; leaving Advanced Mode closes an open panel and stops a live MultiView layout.\n- Back up my Satrine saves one JSON file with bookmarks, history, notes, reminders and settings. Saved passwords are never in this file.\n- Password Vault backup: Back up vault... and Restore vault backup... lock the logins in a .vault file with a backup password you choose (AES-256-GCM with a scrypt key).\n- Tests: 136 unit tests, 47 end-to-end checks and 22 Advanced Mode end-to-end steps.",
-  "publishedAt": "2026-12-24T05:08:06.633Z",
-  "signature": "Yq3un3y3UHbbz6jLv5DK+NZLgKH5quf6W5KxhIau7U5ZFdUpiXnSwaRtyenQu1FvX/gg0rbJSyqvHOVLVQRADA=="
+  "version": "1.5.1",
+  "url": "https://github.com/breakdown6509/satrine-updates/releases/download/v1.5.1/Install-Satrine-1.5.1.exe",
+  "sha256": "c7e75a4fdc89fef3a22503a41f3aa95218e9d9327a49a303ac906906ba3d5755",
+  "size": 140912232,
+  "notes": "Google sign-in bar: on Google OAuth sign-in pages a bar says Google sign-in does not work in this browser and offers Open in Chrome and Open in Edge buttons that open the page where sign-in began. Plain Google sign-in pages keep working. Shorter README and cleaner docs.",
+  "publishedAt": "2026-12-24T05:54:19.144Z",
+  "signature": "dQ7Sn8mVWEEoBGYcdxa3SYMFYy57OM7gptQQP/wep8wGebn1B+1YnVwzQduSQTY5vOlnK7VeXS6QD/KTt4XaAg=="
 }
